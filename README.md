@@ -10,9 +10,10 @@ RGB 영상에서는 조난자의 화면 내 위치를 탐지하고, Depth 영상
 
 ## 시연 영상
 
-[![Go2 동굴 조난자 탐지 시연 썸네일](./thumbnail2.jpg)](./demo2.webm)
+<img width="1920" height="1080" alt="thumbnail2" src="https://github.com/user-attachments/assets/3279c283-6e12-437c-ba23-14b36064e5f5" />
 
-(./demo2.webm)
+Uploading demo2-compressed.mp4…
+
 
 ---
 
