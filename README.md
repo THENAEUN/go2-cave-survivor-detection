@@ -12,7 +12,10 @@ RGB 영상에서는 조난자의 화면 내 위치를 탐지하고, Depth 영상
 
 <img width="1920" height="1080" alt="thumbnail2" src="https://github.com/user-attachments/assets/3279c283-6e12-437c-ba23-14b36064e5f5" />
 
-Uploading demo2-compressed.mp4…
+
+
+
+https://github.com/user-attachments/assets/6b39c02a-411c-4e96-9dec-458af44acc67
 
 
 ---
