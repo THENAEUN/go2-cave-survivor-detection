@@ -12,7 +12,7 @@ RGB 영상에서는 조난자의 화면 내 위치를 탐지하고, Depth 영상
 
 [![Go2 동굴 조난자 탐지 시연 썸네일](./thumbnail2.jpg)](./demo2.webm)
 
-[시연 영상 열기](./demo2.webm)
+(./demo2.webm)
 
 ---
 
